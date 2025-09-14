@@ -1,0 +1,14 @@
+/home/vhr03/Documentos/PUC_MINAS/1P/IntComp/cinco-linguas/atv_acelerador/cs-acelerador/bin/Debug/net9.0/cs-acelerador
+/home/vhr03/Documentos/PUC_MINAS/1P/IntComp/cinco-linguas/atv_acelerador/cs-acelerador/bin/Debug/net9.0/cs-acelerador.deps.json
+/home/vhr03/Documentos/PUC_MINAS/1P/IntComp/cinco-linguas/atv_acelerador/cs-acelerador/bin/Debug/net9.0/cs-acelerador.runtimeconfig.json
+/home/vhr03/Documentos/PUC_MINAS/1P/IntComp/cinco-linguas/atv_acelerador/cs-acelerador/bin/Debug/net9.0/cs-acelerador.dll
+/home/vhr03/Documentos/PUC_MINAS/1P/IntComp/cinco-linguas/atv_acelerador/cs-acelerador/bin/Debug/net9.0/cs-acelerador.pdb
+/home/vhr03/Documentos/PUC_MINAS/1P/IntComp/cinco-linguas/atv_acelerador/cs-acelerador/obj/Debug/net9.0/cs-acelerador.GeneratedMSBuildEditorConfig.editorconfig
+/home/vhr03/Documentos/PUC_MINAS/1P/IntComp/cinco-linguas/atv_acelerador/cs-acelerador/obj/Debug/net9.0/cs-acelerador.AssemblyInfoInputs.cache
+/home/vhr03/Documentos/PUC_MINAS/1P/IntComp/cinco-linguas/atv_acelerador/cs-acelerador/obj/Debug/net9.0/cs-acelerador.AssemblyInfo.cs
+/home/vhr03/Documentos/PUC_MINAS/1P/IntComp/cinco-linguas/atv_acelerador/cs-acelerador/obj/Debug/net9.0/cs-acelerador.csproj.CoreCompileInputs.cache
+/home/vhr03/Documentos/PUC_MINAS/1P/IntComp/cinco-linguas/atv_acelerador/cs-acelerador/obj/Debug/net9.0/cs-acelerador.dll
+/home/vhr03/Documentos/PUC_MINAS/1P/IntComp/cinco-linguas/atv_acelerador/cs-acelerador/obj/Debug/net9.0/refint/cs-acelerador.dll
+/home/vhr03/Documentos/PUC_MINAS/1P/IntComp/cinco-linguas/atv_acelerador/cs-acelerador/obj/Debug/net9.0/cs-acelerador.pdb
+/home/vhr03/Documentos/PUC_MINAS/1P/IntComp/cinco-linguas/atv_acelerador/cs-acelerador/obj/Debug/net9.0/cs-acelerador.genruntimeconfig.cache
+/home/vhr03/Documentos/PUC_MINAS/1P/IntComp/cinco-linguas/atv_acelerador/cs-acelerador/obj/Debug/net9.0/ref/cs-acelerador.dll

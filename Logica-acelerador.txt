@@ -1,0 +1,16 @@
+1 - Declaração de Variaveis
+inteiros - D
+2 - Pedir o valor para o usuario -> D
+-- Logica -- 
+A particula sempre vai andar 3
+1 volta = 8; Resto da divisão é o que andou depois das voltas
+------------
+3 - Manipulação do valor
+D = D - 3
+4 - Checagem do sensor
+SE resto de D igual a 3 -> Imprimir 1
+OU SE resto de D igual a 4 -> Imprimir 2
+SENÃO -> Imprimir 3
+
+Fim do programa
+

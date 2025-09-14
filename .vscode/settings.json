@@ -1,0 +1,7 @@
+{
+    "dotnet.defaultSolution": "cs-camiseta.sln",
+    "files.associations": {
+        ".fantomasignore": "ignore",
+        "iostream": "cpp"
+    }
+}

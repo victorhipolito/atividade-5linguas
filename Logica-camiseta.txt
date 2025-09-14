@@ -1,0 +1,19 @@
+1 - Declaração de Variaveis
+inteiro: N, Ti, P, M, contagemP = 0, contagemM = 0
+
+2 - Solicitação de input do usuario - Quantos alunos? -> N
+
+3 - Loop - Para cada (inteiro i = N; inteiro > 0; inteiro --) faça:
+    - Solicitação de input do usuario - 1 (P) ou 2 (M) -> Ti
+    - SE Ti igual a 1 ENTÃO contagemP++
+    - SENÃO contegemM++
+
+4 - Solicitações do input do usuario
+- Quantas P foram produzidas?  -> P
+- Quantas M foram produzidas?  -> M
+
+5 - Checagem final
+- SE (contagemP >= P) E (contagemM >= M) ENTÃO IMPRIMIR ("S")
+- SENÃO IMPRIMIR ("N")
+
+Fim do programa

@@ -1,0 +1,14 @@
+/home/vhr03/Documentos/PUC_MINAS/1P/IntComp/cinco-linguas/atv_camisetas/cs-camiseta/bin/Debug/net9.0/cs-camiseta
+/home/vhr03/Documentos/PUC_MINAS/1P/IntComp/cinco-linguas/atv_camisetas/cs-camiseta/bin/Debug/net9.0/cs-camiseta.deps.json
+/home/vhr03/Documentos/PUC_MINAS/1P/IntComp/cinco-linguas/atv_camisetas/cs-camiseta/bin/Debug/net9.0/cs-camiseta.runtimeconfig.json
+/home/vhr03/Documentos/PUC_MINAS/1P/IntComp/cinco-linguas/atv_camisetas/cs-camiseta/bin/Debug/net9.0/cs-camiseta.dll
+/home/vhr03/Documentos/PUC_MINAS/1P/IntComp/cinco-linguas/atv_camisetas/cs-camiseta/bin/Debug/net9.0/cs-camiseta.pdb
+/home/vhr03/Documentos/PUC_MINAS/1P/IntComp/cinco-linguas/atv_camisetas/cs-camiseta/obj/Debug/net9.0/cs-camiseta.GeneratedMSBuildEditorConfig.editorconfig
+/home/vhr03/Documentos/PUC_MINAS/1P/IntComp/cinco-linguas/atv_camisetas/cs-camiseta/obj/Debug/net9.0/cs-camiseta.AssemblyInfoInputs.cache
+/home/vhr03/Documentos/PUC_MINAS/1P/IntComp/cinco-linguas/atv_camisetas/cs-camiseta/obj/Debug/net9.0/cs-camiseta.AssemblyInfo.cs
+/home/vhr03/Documentos/PUC_MINAS/1P/IntComp/cinco-linguas/atv_camisetas/cs-camiseta/obj/Debug/net9.0/cs-camiseta.csproj.CoreCompileInputs.cache
+/home/vhr03/Documentos/PUC_MINAS/1P/IntComp/cinco-linguas/atv_camisetas/cs-camiseta/obj/Debug/net9.0/cs-camiseta.dll
+/home/vhr03/Documentos/PUC_MINAS/1P/IntComp/cinco-linguas/atv_camisetas/cs-camiseta/obj/Debug/net9.0/refint/cs-camiseta.dll
+/home/vhr03/Documentos/PUC_MINAS/1P/IntComp/cinco-linguas/atv_camisetas/cs-camiseta/obj/Debug/net9.0/cs-camiseta.pdb
+/home/vhr03/Documentos/PUC_MINAS/1P/IntComp/cinco-linguas/atv_camisetas/cs-camiseta/obj/Debug/net9.0/cs-camiseta.genruntimeconfig.cache
+/home/vhr03/Documentos/PUC_MINAS/1P/IntComp/cinco-linguas/atv_camisetas/cs-camiseta/obj/Debug/net9.0/ref/cs-camiseta.dll
